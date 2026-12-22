@@ -1,0 +1,11 @@
+name: Add a deal
+description: A discount on a Mac app
+title: "Deal: "
+body:
+  - {type: input, id: app, attributes: {label: App name}, validations: {required: true}}
+  - {type: input, id: page, attributes: {label: Seller page that shows the discount, placeholder: "https://"}, validations: {required: true}}
+  - {type: input, id: deal, attributes: {label: Discount and prices, placeholder: "30% off, $29 to $20.30"}, validations: {required: true}}
+  - {type: input, id: ends, attributes: {label: End date, placeholder: "2027-01-02, or not stated"}, validations: {required: true}}
+  - {type: input, id: code, attributes: {label: Code, placeholder: "Leave empty if none"}}
+  - {type: input, id: what, attributes: {label: What the app does, in one plain sentence}, validations: {required: true}}
+  - {type: dropdown, id: relation, attributes: {label: Your relation to the app, options: [I made it, I use it, No relation]}, validations: {required: true}}
