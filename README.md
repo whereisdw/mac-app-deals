@@ -1,6 +1,6 @@
 # Mac app deals: Christmas and New Year 2027
 
-20 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2026-12-22. Expired deals are removed automatically.
+20 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2026-12-23. Expired deals are removed automatically.
 
 No affiliate links. Links go straight to the seller.
 
