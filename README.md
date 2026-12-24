@@ -1,6 +1,6 @@
 # Mac app deals: Christmas and New Year 2027
 
-20 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2026-12-23. Expired deals are removed automatically.
+19 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2026-12-24. Expired deals are removed automatically.
 
 No affiliate links. Links go straight to the seller.
 
@@ -8,7 +8,6 @@ No affiliate links. Links go straight to the seller.
 
 | App | What it does | Deal | Price | Code | Ends |
 |---|---|---|---|---|---|
-| [AgentCenter](https://agentcenter.sh/) | Shows every Claude Code and Codex session, leftover dev servers and disk junk | 50% off | see page | `LAUNCH50` | not stated |
 | [AgentTab](https://agenttab.dev/) | Shows what the next Claude Code or Codex prompt costs before you send it | 50% off | ~~$19~~ $9.50 | - | not stated |
 | [APXY](https://apxy.dev/) | HTTP and HTTPS proxy that a coding agent can read and mock over MCP | 30% off | ~~$99~~ $69.30 | `APXY2026` | not stated |
 | [Fluent](https://fluentmac.app/) | AI assistant that works in every app, with your own plan or local models | 25% off | see page | `SANTA` | Jan 1, 2027 |
