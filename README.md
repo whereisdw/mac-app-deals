@@ -47,6 +47,7 @@ No affiliate links. Links go straight to the seller.
 | [DeadlineBar](https://deadlinebar.app/) | Deadlines, bills and renewals in the menu bar | 25% off | ~~$59.99~~ $44.99 | - | Jan 10, 2027 |
 | [Dook](https://dook.lucianodamiano.it/en/) | A replacement Dock with window previews and a shelf (macOS 26 or later) | Launch price | ~~€14.99~~ €9.99 | - | Jan 12, 2027 |
 | [OtterTally](https://www.ottertally.app/) | Stripe and RevenueCat sales in the menu bar | 35% off, first 100 buyers | ~~$19.99~~ $12.99 | - | not stated |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-macdeal) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically. | 50% off | ~~$9.99~~ $5.00 (3-Mac ~~$14.99~~ $7.50) | Auto | Jan 16, 2027 |
 
 Prices are the seller's own, and tax may be added at checkout. "Not stated" means the seller gives no end date, so the offer may end at any time.
 
