@@ -47,7 +47,7 @@ No affiliate links. Links go straight to the seller.
 | [DeadlineBar](https://deadlinebar.app/) | Deadlines, bills and renewals in the menu bar | 25% off | ~~$59.99~~ $44.99 | - | Jan 10, 2027 |
 | [Dook](https://dook.lucianodamiano.it/en/) | A replacement Dock with window previews and a shelf (macOS 26 or later) | Launch price | ~~€14.99~~ €9.99 | - | Jan 12, 2027 |
 | [OtterTally](https://www.ottertally.app/) | Stripe and RevenueCat sales in the menu bar | 35% off, first 100 buyers | ~~$19.99~~ $12.99 | - | not stated |
-| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-macdeal) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically. | 50% off | ~~$9.99~~ $5.00 (3-Mac ~~$14.99~~ $7.50) | Auto | Jan 16, 2027 |
+| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-macdeal) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents run. No code needed. The discount applies automatically. | 50% off | ~~$9.99~~ $5.00 (3-Mac ~~$14.99~~ $7.50) | Auto | Jan 15, 2027 (ends midnight Pacific, Jan 15) |
 
 Prices are the seller's own, and tax may be added at checkout. "Not stated" means the seller gives no end date, so the offer may end at any time.
 
@@ -69,4 +69,4 @@ A deal is listed when:
 
 ## Who makes this
 
-I'm Dawon Lee, a solo Mac developer. My app is [Lidnight](https://lidnight.app/en/?from=sad-c-macdeal). It keeps a MacBook running with the lid closed while Claude Code or Codex works, then lets it sleep. It isn't on sale right now, so it isn't in the list. The link carries a tag that counts visits from this page and nothing else.
+I'm Dawon Lee, a solo Mac developer. My app is [Lidnight](https://lidnight.app/en/?from=sad-c-macdeal). It keeps a MacBook running with the lid closed while Claude Code or Codex works, then lets it sleep. It is currently 50% off for New Year 2027 (Jan 1 – Jan 15, 2027 (ends midnight Pacific, Jan 15)). The link carries a tag that counts visits from this page and nothing else.
