@@ -1,6 +1,6 @@
 # Mac app deals: Christmas and New Year 2027
 
-11 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2027-01-01. Expired deals are removed automatically.
+9 Mac apps on sale right now. Each offer was read on the seller's own page. Last check: 2027-01-02. Expired deals are removed automatically.
 
 No affiliate links. Links go straight to the seller.
 
@@ -9,7 +9,6 @@ No affiliate links. Links go straight to the seller.
 | App | What it does | Deal | Price | Code | Ends |
 |---|---|---|---|---|---|
 | [APXY](https://apxy.dev/) | HTTP and HTTPS proxy that a coding agent can read and mock over MCP | 30% off | ~~$99~~ $69.30 | `APXY2026` | not stated |
-| [Fluent](https://fluentmac.app/) | AI assistant that works in every app, with your own plan or local models | 25% off | see page | `SANTA` | Jan 1, 2027 |
 
 ### Cleaning and disk space
 
@@ -25,12 +24,6 @@ No affiliate links. Links go straight to the seller.
 | [AVE AI Video Editor](https://www.aivideoeditor.app/) | Edits video from a written description, on a real timeline | 30% off, Lifetime price shown | ~~$99~~ $69.30 | - | not stated |
 | [Linger](https://withlinger.com/) | Local visual reference library with offline text search | About 20% off, Lifetime price shown | ~~$79~~ $63 | - | Jan 15, 2027 |
 | [Sqrin](https://sqrin.app/) | Live zoom while you share your screen | 30% off | ~~$49.99~~ $34.99 | `30OFF` | not stated |
-
-### Productivity and focus
-
-| App | What it does | Deal | Price | Code | Ends |
-|---|---|---|---|---|---|
-| [Copyback](https://getcopyback.com/) | Clipboard history for text, code, pictures and files | New Year price | $4.99 | - | Jan 7, 2027 |
 
 ### Windows, Dock and menu bar
 
